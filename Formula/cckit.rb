@@ -5,9 +5,9 @@
 class Cckit < Formula
   desc "Project operating system for coding agents — the full GitHub work lifecycle as a CLI"
   homepage "https://cckit.dev"
-  url "https://github.com/jeiemgi/cckit/archive/refs/tags/v0.14.0.tar.gz"
-  sha256 "ea7b515e9fd96e4710fe1b8a273767d67dd70209b41eeef206531f30514abedc"
-  version "0.14.0"
+  url "https://github.com/jeiemgi/cckit/archive/refs/tags/v0.15.0.tar.gz"
+  sha256 "af611d5e23b53ee6074cc78cb91dc6d7c79cc2a5aa88183c52c42e45ffc5830c"
+  version "0.15.0"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/jeiemgi/cckit.git", branch: "main"
 
